@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+.env
+.venv/
+venv/
+node_modules/
+dist/
+pilot_pack/dellivery_pack_v1.1.zip
+.pytest_cache/
+eval_report.json

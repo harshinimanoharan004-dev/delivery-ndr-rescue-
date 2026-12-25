@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.wa-chat-bg {
+  background-color: #efeae2;
+  background-image: radial-gradient(rgba(7, 94, 84, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Clean custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
